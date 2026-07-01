@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Typing animation header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Mohamed+Ashraf+M;B.Tech+IT+Student+%40+VSB+Engineering+College;Full+Stack+%2B+Blockchain+Developer;Currently+learning+Spring+Boot+%26+React" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&lines=Hi+there%2C+I'm+Mohamed+Ashraf+M;B.Tech+IT+Student+%40+VSB+Engineering+College;Full+Stack+%2B+Blockchain+Developer;Currently+learning+Spring+Boot+%26+React" alt="Typing SVG" />
 
 <br/>
 
